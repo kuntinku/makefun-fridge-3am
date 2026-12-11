@@ -214,6 +214,14 @@ def draw():
     cv.ellipse(450, 462, 22, 7, rgb(240, 240, 230))
     for (cx, cy) in ((442, 460), (452, 458), (458, 462), (446, 464)):
         cv.circle(cx, cy, 2, rgb(120, 90, 50))
+    # a cookie plate at the front of the table, for the chair of the meeting
+    cv.ellipse(450, 552, 34, 11, rgb(235, 235, 225))
+    cv.circle(440, 550, 9, rgb(190, 140, 70))
+    cv.circle(442, 548, 2, rgb(90, 50, 20))
+    cv.circle(438, 552, 2, rgb(90, 50, 20))
+    cv.circle(460, 550, 9, rgb(190, 140, 70))
+    cv.circle(462, 548, 2, rgb(90, 50, 20))
+    cv.circle(458, 552, 2, rgb(90, 50, 20))
 
     # --- bottom shelf: the cake, one bite taken, playing innocent ---
     # cake slice: wedge with pink frosting
